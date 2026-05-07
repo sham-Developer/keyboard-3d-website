@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | The Future of Tactile Art</title>
+    <meta name="description" content="AURA Mechanical Keyboard - A symphony of light and precision. Experience the ultimate tactile journey with vibrant RGB and unibody engineering.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#030008">
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <h1 class="logo">AURA<span>.</span></h1>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <p id="loader-text" class="loader-text">Igniting Core... 0%</p>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AURA<span>.</span></a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Design</a>
+                <a href="#features">Features</a>
+                <a href="#specs">Specs</a>
+            </div>
+            <a href="#" class="cta-button">Order Aura</a>
+            <button class="menu-toggle">
+                <span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Canvas Container -->
+    <div class="canvas-wrapper">
+        <canvas id="animation-canvas"></canvas>
+        <div class="canvas-overlay"></div>
+    </div>
+
+    <main>
+        <!-- Hero Header -->
+        <section id="about" class="hero-header-section">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="eyebrow">The Evolution of Typing</span>
+                    <h1>FEEL THE <br><span class="gradient-text">VIBRANT ENERGY.</span></h1>
+                    <p>Aura isn't just a keyboard; it's a masterpiece of light and motion. Engineered for those who demand performance wrapped in beauty.</p>
+                    <div class="hero-actions">
+                        <a href="#experience" class="cta-button">Experience Aura</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animation Phase -->
+        <div id="experience" class="animation-scroll-container">
+            <section class="scroll-section">
+                <div class="content-box">
+                    <span class="eyebrow">Sculpted</span>
+                    <h2>UNIBODY PURITY</h2>
+                    <p>Milled from aerospace-grade aluminum and finished with a shimmering satin coat that reacts to ambient light.</p>
+                </div>
+            </section>
+            
+            <section class="scroll-section">
+                <div class="content-box align-right">
+                    <span class="eyebrow">Tactile</span>
+                    <h2>AURA CHRONOS</h2>
+                    <p>Our proprietary linear switches are factory-lubed for a typing experience that feels like sliding on silk.</p>
+                </div>
+            </section>
+
+            <section class="scroll-section">
+                <div class="content-box">
+                    <span class="eyebrow">Dynamic</span>
+                    <h2>NEON SYNC</h2>
+                    <p>Real-time lighting effects that sync with your gameplay, music, or mood. Immerse yourself in the glow.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Features Grid -->
+        <section id="features" class="static-section features-grid reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Innovation</span>
+                    <h2>WHY AURA?</h2>
+                </div>
+                <div class="grid">
+                    <div class="feature-card vibrant-violet">
+                        <span class="icon">✨</span>
+                        <h3>Gasket Mount</h3>
+                        <p>A multi-layer dampening system for a deep, resonant sound profile.</p>
+                    </div>
+                    <div class="feature-card vibrant-blue">
+                        <span class="icon">🔥</span>
+                        <h3>Hot-Swap PCB</h3>
+                        <p>Experiment with any switch on the market without needing a soldering iron.</p>
+                    </div>
+                    <div class="feature-card vibrant-cyan">
+                        <span class="icon">🚀</span>
+                        <h3>Ultra-Sync</h3>
+                        <p>Zero-lag wireless connectivity via 2.4GHz Aura-Link technology.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specs Section -->
+        <section id="specs" class="static-section specs-section reveal">
+            <div class="container">
+                <div class="specs-wrapper">
+                    <div class="specs-content">
+                        <h2>Craftsmanship</h2>
+                        <ul class="specs-list">
+                            <li><span>Structure</span><span>6061 Series Aluminum</span></li>
+                            <li><span>Keycaps</span><span>Side-printed Gradient PBT</span></li>
+                            <li><span>Connectivity</span><span>Type-C / BT 5.2 / 2.4G</span></li>
+                            <li><span>Weight</span><span>4.2 lbs of Pure Quality</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section reveal">
+            <div class="container">
+                <h2>START YOUR JOURNEY.</h2>
+                <p>Limited batch release. Secure your Aura today.</p>
+                <a href="#" class="cta-button">Shop Collection</a>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <a href="#" class="logo">AURA<span>.</span></a>
+                        <p>Lighting up the desk of tomorrow.</p>
+                    </div>
+                    <div class="footer-links">
+                        <div class="link-group">
+                            <h4>Explore</h4>
+                            <a href="#">Design</a>
+                            <a href="#">Tech</a>
+                            <a href="#">Aura App</a>
+                        </div>
+                        <div class="link-group">
+                            <h4>Connect</h4>
+                            <a href="#">Discord</a>
+                            <a href="#">Instagram</a>
+                            <a href="#">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Aura Technologies. Made with passion.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <div class="scroll-indicator">
+        <div class="mouse"><div class="wheel"></div></div>
+    </div>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+</html>
